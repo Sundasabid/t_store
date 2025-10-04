@@ -12,9 +12,9 @@ class TImages {
 
   //On boarding images
   static const String onBoardingImage1 =
-      "assets/images/on_boarding_images/sammy-line-searching.png";
+      "https://www.google.com/url?sa=i&url=https%3A%2F%2Ficons8.com%2Fillustrations%2Fillustration%2Fsammy-line-man-and-woman-shopping&psig=AOvVaw0DUs2e6FxfIhBH_QVY8uPl&ust=1759688616772000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCPCUtomVi5ADFQAAAAAdAAAAABAK";
   static const String onBoardingImage2 =
-      "assets/images/on_boarding_images/sammy-line-shopping.svg";
+      "https://www.google.com/url?sa=i&url=https%3A%2F%2Ficons8.com%2Fillustrations%2Fillustration%2Fsammy-line-man-and-woman-shopping&psig=AOvVaw0DUs2e6FxfIhBH_QVY8uPl&ust=1759688616772000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCPCUtomVi5ADFQAAAAAdAAAAABAK";
   static const String onBoardingImage3 =
-      "assets/images/on_boarding_images/sammy-line-delivery.svg";
+      "https://www.google.com/url?sa=i&url=https%3A%2F%2Ficons8.com%2Fillustrations%2Fillustration%2Fsammy-line-man-and-woman-shopping&psig=AOvVaw0DUs2e6FxfIhBH_QVY8uPl&ust=1759688616772000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCPCUtomVi5ADFQAAAAAdAAAAABAK";
 }
